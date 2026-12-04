@@ -6,6 +6,6 @@
   "certificate_monitor": true,
   "expiry_alerts": true,
   "sha256_required": true,
-  "private_key_upload": false,
+  "private_key_upload": true,
   "automatic_install": false
 }
