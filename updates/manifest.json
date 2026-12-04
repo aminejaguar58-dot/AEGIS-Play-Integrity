@@ -1,1 +1,11 @@
-
+{
+  "project": "AEGIS",
+  "version": "1.0.2",
+  "channel": "stable",
+  "update_check": true,
+  "certificate_monitor": true,
+  "expiry_alerts": true,
+  "sha256_required": true,
+  "private_key_upload": false,
+  "automatic_install": false
+}
