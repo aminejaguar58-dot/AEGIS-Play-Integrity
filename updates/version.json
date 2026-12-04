@@ -1,0 +1,11 @@
+{
+  "project": "AEGIS",
+  "version": "1.0.2",
+  "channel": "stable",
+  "release_date": "2026-12-04",
+  "changelog": [
+    "Added certificate monitoring",
+    "Added expiry alerts",
+    "Added SHA256 verification"
+  ]
+}
